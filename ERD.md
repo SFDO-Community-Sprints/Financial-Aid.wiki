@@ -1,1 +1,1 @@
-<a href="https://photos.app.goo.gl/1PQucR221UVGRBTn7" target="_blank"> ERD </a>
+<a href="https://photos.app.goo.gl/1PQucR221UVGRBTn7" target='_blank'> ERD </a>
