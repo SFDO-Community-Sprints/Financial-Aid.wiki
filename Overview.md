@@ -4,11 +4,11 @@ Objects involved
 
 **Contact** (the student that is receiving funding)
 
-**Affiliation** (what is connecting the Account, and the Student - creating the Affilication the student has at the Institution)
+**Affiliation** (what is connecting the Account, and the Student - creating the Affiliation the student has at the Institution)
 
-**Funding Source** - Contains the defition of the funding that the Institution awards, may contain the Max Money, Start Date, End date, Funding Type, Funding Name, etc)
+**Funding Source** - Contains the definition of the funding that the Institution awards, may contain the Max Money, Start Date, End date, Funding Type, Funding Name, etc)
 
-**Student Funds** - Student, the Fund Source, AID Term, --- Most students will have many records per Aid TERM
+**Student Funds** - Student, the Fund Source, AID Term, Status (Pending, Offered, Accept, Cancelled, Declined), Dispersed - Yes/No, , --- Most students will have many records per Aid TERM
 
 **Student Fund Requirements** - requirements the student must fulfill to receive the funding. (ex. student must write an essay, or other things
 
